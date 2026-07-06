@@ -126,6 +126,20 @@ export class BaseClass {
             xlsx.writeFile(workbook, filePath);
         }
 
+        static async MaximizeWindow(page: Page) {
+            await page.setViewportSize({ width: 1920, height: 1080 });
+        }
+
+        static async MinimizeWindow(page: Page) {
+            await page.setViewportSize({ width: 800, height: 600 });
+        }   
+
+        static async scrolldownbyelement(page: Page, element: any) {
+            const box = await element.boundingBox();        
+            if (box) {    
+                await page.mouse.wheel(0, box.y + box.height);
+            }   
+
     
 
 
@@ -135,4 +149,4 @@ export class BaseClass {
 
    
 }
-    
+}

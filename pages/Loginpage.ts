@@ -12,7 +12,7 @@ export class Loginpage {
     constructor(page : Page)
     {
         this.page = page;
-        this.username = page.locator("//input[@id='user-name       fd']");
+        this.username = page.locator("//input[@id='user-name']");
         this.password = page.locator("//input[@id='password']");
         this.loginbutton = page.locator("//input[@id='login-button']");
     }

@@ -28,7 +28,7 @@ export class Productpage
 
     async logout()
     {
-       // await BaseClass.verifyElementVisible(this.OpenMenuButton);
+        await BaseClass.verifyElementVisible(this.OpenMenuButton);
         await BaseClass.clickElement(this.OpenMenuButton);
         await this.page.waitForTimeout(2000);
         await BaseClass.clickElement(this.LogoutButton);
