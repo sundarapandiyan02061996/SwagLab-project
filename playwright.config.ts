@@ -20,6 +20,7 @@ export default defineConfig({
   
   testDir: './tests',
   timeout: 30 * 1000,
+  globalSetup: "./global.login.ts",
   /* Run tests in files in parallel */
   fullyParallel: false,
   /* Fail the build on CI if you accidentally left test.only in the source code. */
@@ -46,6 +47,7 @@ export default defineConfig({
     actionTimeout: 0,
     navigationTimeout: 30000,
     baseURL: process.env.BASE_URL,
+    storageState: 'storageState.json',
 
   },
 

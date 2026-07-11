@@ -138,15 +138,7 @@ export class BaseClass {
             const box = await element.boundingBox();        
             if (box) {    
                 await page.mouse.wheel(0, box.y + box.height);
-            }   
-
-    
-
-
-
-
-
-
+            }
    
 }
 }

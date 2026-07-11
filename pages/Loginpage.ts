@@ -19,10 +19,11 @@ export class Loginpage {
 
     async Login()
     {
-         console.log("USERNAME =", process.env.USERNAME);
-         console.log("PASSWORD =", process.env.PASSWORD);
-        await this.username.fill(process.env.SWAG_USERNAME ?? '');
-        await this.password.fill(process.env.SWAG_PASSWORD ?? '');
+        const env = (globalThis as any).process?.env ?? {};
+        console.log("USERNAME =", env.USERNAME);
+        console.log("PASSWORD =", env.PASSWORD);
+        await this.username.fill(env.SWAG_USERNAME ?? '');
+        await this.password.fill(env.SWAG_PASSWORD ?? '');
         //await this.page.pause();
         await this.loginbutton.click();
     }
